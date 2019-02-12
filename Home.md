@@ -10,4 +10,4 @@ For this purpose, it employs various optimisation techniques in order to generat
 Morph-RDB has been tested with real queries from various Spanish/EU projects and has proven to work faster than other state-of-the-art tools available. At the moment, Morph-RDB works with MySQL, Oracle, PostgreSQL, H2, CSV files and MonetDB.
 
 ---
-~~ Links: **Installation** y **Usage** ~~
+An easy guide for [Installation](https://github.com/anaigmo/morph-rdb/wiki/Installation) and [Usage](https://github.com/anaigmo/morph-rdb/wiki/Usage) is also provided. 
