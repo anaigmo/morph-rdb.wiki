@@ -1,5 +1,6 @@
-There are two different ways to install Morph, using Git and Maven or manually. 
+There are two different ways to install morph-RDB, using Git and Maven or manually. 
 
+# Table of contents 
 - [Installation](#installation)
   * [Using Git and Maven](#using-git-and-maven)
   * [Manually](#manually)
