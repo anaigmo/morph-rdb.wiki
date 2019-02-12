@@ -1,5 +1,11 @@
 There are two different ways to install Morph, using Git and Maven or manually. 
 
+- [Installation](#installation)
+  * [Using Git and Maven](#using-git-and-maven)
+  * [Manually](#manually)
+    + [On Windows](#on-windows)
+    + [On Linux](#on-linux)
+
 # Using Git and Maven
 The information provided here should be useful for users who want to install and make use of morph-RDB from a **linux command line**. In this case, you have to follow the following instructions:
 
