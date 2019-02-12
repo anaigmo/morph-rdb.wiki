@@ -1,5 +1,19 @@
 This page provides the necessary information to run morph-RDB. First with some **predefined examples** with datasets in different formats, such as Oracle, MySQL and H2; then with the **testcases**, and finally how to run it **on your own**. 
 
+# Table of Contents
+- [Predefined R2RML mapping examples from the command line](#predefined-r2rml-mapping-examples-from-the-command-line)
+  * [With H2](#with-h2)
+  * [With MySQL](#with-mysql)
+- [Set of W3C Direct Mapping Test Cases using the morph-RDB automatic mappings generator from a command line](#set-of-w3c-direct-mapping-test-cases-using-the-morph-rdb-automatic-mappings-generator-from-a-command-line)
+- [On your own](#on-your-own)
+  * [Mapping file](#mapping-file)
+  * [Properties file](#properties-file)
+  * [SH/BAT file](#sh-bat-file)
+  * [Query file (optional)](#query-file--optional-)
+- [CSV files](#csv-files)
+  * [Predefined examples](#predefined-examples)
+  * [On your own](#on-your-own-1)
+
 # Predefined R2RML mapping examples from the command line
 
 The examples are based on the paper: http://users.dcc.uchile.cl/~cgutierr/papers/tods09.pdf (page 16.7).
